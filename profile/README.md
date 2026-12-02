@@ -20,9 +20,25 @@ _Brazilian Zcash community: education in Portuguese, events and open-source tool
 | [gamehub](https://github.com/zcashbr/gamehub)                         | ZecQuiz em quiosque, offline, para eventos                                |
 | [road_to_vice_city](https://github.com/zcashbr/road_to_vice_city)     | Registro público e verificável dos sorteios Road to Vice City             |
 
+## Mais projetos da equipe
+
+Ferramentas mantidas por integrantes da Zcash Brasil fora desta organização:
+
+| Projeto | O que é |
+| --- | --- |
+| [zecstats](https://github.com/james-katz/zecstats) | Bot do Discord com estatísticas da Zcash |
+| [zingolib-wrapper](https://github.com/james-katz/zingolib-wrapper) | Carteira Zcash para Node.js, usada no faucet e nos bots |
+| [zcash-vending-machine](https://github.com/james-katz/zcash-vending-machine) | Máquina de vendas que aceita Zcash |
+| [radiozec](https://github.com/james-katz/radiozec) | Rádio comunitária movida a Zcash |
+| [zcash-brazil](https://github.com/james-katz/zcash-brazil) | Entregas de desenvolvimento mês a mês, por milestones |
+
 ## Transparência
 
-O trabalho da Zcash Brasil é financiado pela Zcash Community Grants. Todo mês publicamos um report no fórum da Zcash, e o [histórico](https://github.com/zcashbr/zcash-brasil-historico) reúne os resumos desses reports e os pagamentos recebidos desde 2023.
+O trabalho da Zcash Brasil é financiado pela Zcash Community Grants. Todo mês publicamos um report no fórum da Zcash, e o [histórico](https://github.com/zcashbr/zcash-brasil-historico) reúne as propostas, os resumos desses reports e os pagamentos recebidos desde 2023.
+
+## Contribuir
+
+Veja como [contribuir](https://github.com/zcashbr/.github/blob/main/CONTRIBUTING.md) e como [reportar uma falha de segurança](https://github.com/zcashbr/.github/blob/main/SECURITY.md).
 
 ## Contato
 
