@@ -6,6 +6,7 @@ Thank you for helping Zcash Brasil. Contributions in English or Portuguese are w
 
 - Look for an existing issue or pull request on the same subject.
 - For anything larger than a small fix, open an issue first and describe what you want to change, so we can agree on the approach.
+- Paid tasks are listed in [zcashbr/bounties](https://github.com/zcashbr/bounties).
 - Security problems do not go in issues: follow the [security policy](SECURITY.md).
 
 ## Pull requests

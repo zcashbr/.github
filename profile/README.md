@@ -38,7 +38,7 @@ O trabalho da Zcash Brasil é financiado pela Zcash Community Grants. Todo mês 
 
 ## Contribuir
 
-Veja como [contribuir](https://github.com/zcashbr/.github/blob/main/CONTRIBUTING.md) e como [reportar uma falha de segurança](https://github.com/zcashbr/.github/blob/main/SECURITY.md).
+Tarefas com recompensa em ZEC ficam em [bounties](https://github.com/zcashbr/bounties). Veja também como [contribuir](https://github.com/zcashbr/.github/blob/main/CONTRIBUTING.md) e como [reportar uma falha de segurança](https://github.com/zcashbr/.github/blob/main/SECURITY.md).
 
 ## Contato
 
